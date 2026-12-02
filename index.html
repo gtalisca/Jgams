@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pong</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>Pong</h1>
+
+    <div class="scoreboard" aria-label="Score">
+      <span>You: <strong id="player-score">0</strong></span>
+      <span>Computer: <strong id="computer-score">0</strong></span>
+    </div>
+
+    <canvas id="game" width="800" height="500" aria-label="Pong game">
+      Your browser does not support HTML canvas.
+    </canvas>
+
+    <p>Move your mouse over the game or use the ↑ and ↓ arrow keys.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
